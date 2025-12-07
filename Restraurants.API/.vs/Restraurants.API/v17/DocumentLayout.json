@@ -1,0 +1,1470 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.api\\middlewares\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|solutionrelative:middlewares\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.api\\middlewares\\timeloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|solutionrelative:middlewares\\timeloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910A803A-1ED5-43C6-A3FE-70F6ED6B0BF7}|..\\Restraurants.Infrastructure\\Restraurants.Infrastructure.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.infrastructure\\requirements\\minimumagerequirementhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\validators\\createrestraurantcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A65E891-BD78-4E86-8E44-12CBD2B4F458}|..\\Restraurants.Application.Tests\\Restraurants.Application.Tests.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application.tests\\features\\restraurant\\dtos\\restraurantsprofiletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A65E891-BD78-4E86-8E44-12CBD2B4F458}|..\\Restraurants.Application.Tests\\Restraurants.Application.Tests.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application.tests\\features\\restraurant\\handlers\\createrestraurantcommandhandlertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\extensions\\serviceclassextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\handlers\\createrestraurantcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\dtos\\restraurantsprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.api\\controllers\\restraurantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|solutionrelative:controllers\\restraurantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\handlers\\getallrestraurantqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\dtos\\restraurantdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A65E891-BD78-4E86-8E44-12CBD2B4F458}|..\\Restraurants.Application.Tests\\Restraurants.Application.Tests.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application.tests\\features\\users\\usercontexttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\users\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A65E891-BD78-4E86-8E44-12CBD2B4F458}|..\\Restraurants.Application.Tests\\Restraurants.Application.Tests.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application.tests\\features\\users\\currentusertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\users\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F80988F-B42C-4DBE-868E-6211E71C3C79}|..\\Restraurants.Domain\\Restraurants.Domain.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.domain\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F80988F-B42C-4DBE-868E-6211E71C3C79}|..\\Restraurants.Domain\\Restraurants.Domain.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.domain\\exceptions\\forbidexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F80988F-B42C-4DBE-868E-6211E71C3C79}|..\\Restraurants.Domain\\Restraurants.Domain.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.domain\\entities\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\dishes\\handlers\\deletedishcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\handlers\\updaterestraurantcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\handlers\\deleterestraurantcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\interfaces\\irestraurantauthorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\interfaces\\repositories\\igenericrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910A803A-1ED5-43C6-A3FE-70F6ED6B0BF7}|..\\Restraurants.Infrastructure\\Restraurants.Infrastructure.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.infrastructure\\services\\restraurantauthorizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F80988F-B42C-4DBE-868E-6211E71C3C79}|..\\Restraurants.Domain\\Restraurants.Domain.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.domain\\constants\\resourceoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\migrations\\20251120085906_add-retraurant-owner-properties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\seedings\\restraurantseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\seedings\\irestraurantseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910A803A-1ED5-43C6-A3FE-70F6ED6B0BF7}|..\\Restraurants.Infrastructure\\Restraurants.Infrastructure.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.infrastructure\\authorisation\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910A803A-1ED5-43C6-A3FE-70F6ED6B0BF7}|..\\Restraurants.Infrastructure\\Restraurants.Infrastructure.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.infrastructure\\requirements\\createdmultiplerestaurantsrequirementhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910A803A-1ED5-43C6-A3FE-70F6ED6B0BF7}|..\\Restraurants.Infrastructure\\Restraurants.Infrastructure.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.infrastructure\\requirements\\createdmultiplerestaurantsrequirement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910A803A-1ED5-43C6-A3FE-70F6ED6B0BF7}|..\\Restraurants.Infrastructure\\Restraurants.Infrastructure.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.infrastructure\\requirements\\minimumagerequirement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\dishes\\queries\\getdishesforrestaurant\\getdishesforrestaurantqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.api\\controllers\\dishescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|solutionrelative:controllers\\dishescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F80988F-B42C-4DBE-868E-6211E71C3C79}|..\\Restraurants.Domain\\Restraurants.Domain.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.domain\\entities\\restraurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\dishes\\handlers\\createdishcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\handlers\\getrestraurantbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\repositories\\restraurantsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\dishes\\queries\\getdishesforrestaurant\\getdishesforrestaurantquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\restraurantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.api\\restraurants.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|solutionrelative:restraurants.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\interfaces\\repositories\\idishesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\repositories\\dishesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\dishes\\commands\\createdish\\createdishcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\command\\createrestraurantcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\interfaces\\repositories\\irestraurantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\users\\handlers\\updateuserdetailscommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\users\\handlers\\removeuserrolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\users\\handlers\\assignuserrolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.api\\controllers\\identitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|solutionrelative:controllers\\identitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F80988F-B42C-4DBE-868E-6211E71C3C79}|..\\Restraurants.Domain\\Restraurants.Domain.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.domain\\entities\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F80988F-B42C-4DBE-868E-6211E71C3C79}|..\\Restraurants.Domain\\Restraurants.Domain.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910A803A-1ED5-43C6-A3FE-70F6ED6B0BF7}|..\\Restraurants.Infrastructure\\Restraurants.Infrastructure.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.infrastructure\\authorisation\\restraurantuserclaimsprincipalfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910A803A-1ED5-43C6-A3FE-70F6ED6B0BF7}|..\\Restraurants.Infrastructure\\Restraurants.Infrastructure.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.infrastructure\\extensions\\serviceclassextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\users\\commands\\updateuserdetails\\updateuserdetailscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\users\\commands\\updateuserdetails\\assignuserrolecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\users\\commands\\updateuserdetails\\removeuserrolecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F80988F-B42C-4DBE-868E-6211E71C3C79}|..\\Restraurants.Domain\\Restraurants.Domain.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.domain\\constants\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\extensions\\servicecollectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\validators\\createdishcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\interfaces\\iusercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.api\\extensions\\webapplicationbuilderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|solutionrelative:extensions\\webapplicationbuilderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\migrations\\20251118045702_identity-added.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\dishes\\queries\\getdishbyidforrestaurant\\getdishbyidforrestaurantqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\dishes\\queries\\getdishbyidforrestaurant\\getdishbyidforrestaurantquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\dishes\\commands\\deletedish\\deletealldishesforrestaurantcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\dishes\\dishprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\dishes\\dishdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\query\\getallrestraurantquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\command\\updaterestraurantcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\command\\deleterestraurantcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\restraurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\irestraurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\query\\getrestraurantbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\features\\restraurant\\dtos\\createrestraurantdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\validators\\createrestraurantdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\restraurants.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910A803A-1ED5-43C6-A3FE-70F6ED6B0BF7}|..\\Restraurants.Infrastructure\\Restraurants.Infrastructure.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.infrastructure\\restraurants.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.api\\restraurants.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|solutionrelative:restraurants.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.api\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{3D4B9A65-9731-4D15-90BB-520E853AAB35}|Restraurants.API.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\migrations\\20251113071417_tables-addition.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\migrations\\20251113071417_tables-addition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\migrations\\20251113055429_initial-schema-for-restraurantdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\migrations\\restraurantdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251113054432_initial-schema-for-restraurantDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E186DFA-A02A-4E78-A9A8-8ABFF35BEF92}|..\\Restraurants.Application\\Restraurants.Application.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.application\\restraurants.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Command\\CreateRestraurantCommandHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Query\\GetAllRestraurantQueryHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DF392F-8CB3-4FDA-8E89-25575A94597D}|..\\Restraurants.Persistence\\Restraurants.Persistence.csproj|c:\\users\\divesh.mittal\\desktop\\restraurants\\restraurants.persistence\\migrations\\20251118204934_added-additional-user-details.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ServiceClassExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Extensions\\ServiceClassExtensions.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Extensions\\ServiceClassExtensions.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Extensions\\ServiceClassExtensions.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Extensions\\ServiceClassExtensions.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:28:08.541Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MinimumAgeRequirementHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Requirements\\MinimumAgeRequirementHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Infrastructure\\Requirements\\MinimumAgeRequirementHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Requirements\\MinimumAgeRequirementHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Infrastructure\\Requirements\\MinimumAgeRequirementHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:57:23.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TimeLoggingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Middlewares\\TimeLoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "Middlewares\\TimeLoggingMiddleware.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Middlewares\\TimeLoggingMiddleware.cs",
+              "RelativeToolTip": "Middlewares\\TimeLoggingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:38:42.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ErrorHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Middlewares\\ErrorHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "Middlewares\\ErrorHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Middlewares\\ErrorHandlingMiddleware.cs",
+              "RelativeToolTip": "Middlewares\\ErrorHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T12:36:35.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-17T10:58:59.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RestraurantsProfile.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\DTOs\\RestraurantsProfile.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\DTOs\\RestraurantsProfile.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\DTOs\\RestraurantsProfile.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\DTOs\\RestraurantsProfile.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:13:47.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateRestraurantCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Validators\\CreateRestraurantCommandValidator.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Validators\\CreateRestraurantCommandValidator.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Validators\\CreateRestraurantCommandValidator.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Validators\\CreateRestraurantCommandValidator.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T09:33:46.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RestraurantsProfileTests.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application.Tests\\Features\\Restraurant\\DTOs\\RestraurantsProfileTests.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application.Tests\\Features\\Restraurant\\DTOs\\RestraurantsProfileTests.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application.Tests\\Features\\Restraurant\\DTOs\\RestraurantsProfileTests.cs",
+              "RelativeToolTip": "..\\Restraurants.Application.Tests\\Features\\Restraurant\\DTOs\\RestraurantsProfileTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T06:06:05.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateRestraurantCommandHandlerTests.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application.Tests\\Features\\Restraurant\\Handlers\\CreateRestraurantCommandHandlerTests.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application.Tests\\Features\\Restraurant\\Handlers\\CreateRestraurantCommandHandlerTests.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application.Tests\\Features\\Restraurant\\Handlers\\CreateRestraurantCommandHandlerTests.cs",
+              "RelativeToolTip": "..\\Restraurants.Application.Tests\\Features\\Restraurant\\Handlers\\CreateRestraurantCommandHandlerTests.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T09:01:05.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetAllRestraurantQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Handlers\\GetAllRestraurantQueryHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\Handlers\\GetAllRestraurantQueryHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Handlers\\GetAllRestraurantQueryHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\Handlers\\GetAllRestraurantQueryHandler.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAxwA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T19:49:22.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Repositories\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAawCYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T18:31:28.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateRestraurantCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Handlers\\CreateRestraurantCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\Handlers\\CreateRestraurantCommandHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Handlers\\CreateRestraurantCommandHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\Handlers\\CreateRestraurantCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAD4vwoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T19:54:57.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RestraurantController.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Controllers\\RestraurantController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RestraurantController.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Controllers\\RestraurantController.cs",
+              "RelativeToolTip": "Controllers\\RestraurantController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:00:06.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RestraurantDTO.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\DTOs\\RestraurantDTO.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\DTOs\\RestraurantDTO.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\DTOs\\RestraurantDTO.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\DTOs\\RestraurantDTO.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:13:28.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserContextTests.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application.Tests\\Features\\Users\\UserContextTests.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application.Tests\\Features\\Users\\UserContextTests.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application.Tests\\Features\\Users\\UserContextTests.cs",
+              "RelativeToolTip": "..\\Restraurants.Application.Tests\\Features\\Users\\UserContextTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T05:31:33.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserContext.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\UserContext.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Users\\UserContext.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\UserContext.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Users\\UserContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T19:58:49.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CurrentUserTests.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application.Tests\\Features\\Users\\CurrentUserTests.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application.Tests\\Features\\Users\\CurrentUserTests.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application.Tests\\Features\\Users\\CurrentUserTests.cs",
+              "RelativeToolTip": "..\\Restraurants.Application.Tests\\Features\\Users\\CurrentUserTests.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwDYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T04:51:35.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CurrentUser.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\CurrentUser.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Users\\CurrentUser.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\CurrentUser.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Users\\CurrentUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T19:57:08.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ForbidException.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Exceptions\\ForbidException.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Domain\\Exceptions\\ForbidException.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Exceptions\\ForbidException.cs",
+              "RelativeToolTip": "..\\Restraurants.Domain\\Exceptions\\ForbidException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T09:55:18.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Domain\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "..\\Restraurants.Domain\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:18:58.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Entities\\Address.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Domain\\Entities\\Address.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Entities\\Address.cs",
+              "RelativeToolTip": "..\\Restraurants.Domain\\Entities\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T10:57:39.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdateRestraurantCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Handlers\\UpdateRestraurantCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\Handlers\\UpdateRestraurantCommandHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Handlers\\UpdateRestraurantCommandHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\Handlers\\UpdateRestraurantCommandHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBgAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:16:32.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DeleteRestraurantCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Handlers\\DeleteRestraurantCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\Handlers\\DeleteRestraurantCommandHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Handlers\\DeleteRestraurantCommandHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\Handlers\\DeleteRestraurantCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:16:24.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DeleteDishCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Handlers\\DeleteDishCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Dishes\\Handlers\\DeleteDishCommandHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Handlers\\DeleteDishCommandHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Dishes\\Handlers\\DeleteDishCommandHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T18:09:30.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IRestraurantAuthorizationService.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Interfaces\\IRestraurantAuthorizationService.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Interfaces\\IRestraurantAuthorizationService.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Interfaces\\IRestraurantAuthorizationService.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Interfaces\\IRestraurantAuthorizationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T09:31:33.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RestraurantAuthorizationService.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Services\\RestraurantAuthorizationService.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Infrastructure\\Services\\RestraurantAuthorizationService.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Services\\RestraurantAuthorizationService.cs",
+              "RelativeToolTip": "..\\Restraurants.Infrastructure\\Services\\RestraurantAuthorizationService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T09:19:12.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ResourceOperation.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Constants\\ResourceOperation.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Domain\\Constants\\ResourceOperation.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Constants\\ResourceOperation.cs",
+              "RelativeToolTip": "..\\Restraurants.Domain\\Constants\\ResourceOperation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T09:32:46.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IGenericRespository.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Interfaces\\Repositories\\IGenericRespository.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Interfaces\\Repositories\\IGenericRespository.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Interfaces\\Repositories\\IGenericRespository.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Interfaces\\Repositories\\IGenericRespository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T18:27:01.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20251120085906_add-retraurant-owner-properties.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251120085906_add-retraurant-owner-properties.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Migrations\\20251120085906_add-retraurant-owner-properties.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251120085906_add-retraurant-owner-properties.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Migrations\\20251120085906_add-retraurant-owner-properties.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T08:59:06.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RestraurantSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Seedings\\RestraurantSeeder.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Seedings\\RestraurantSeeder.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Seedings\\RestraurantSeeder.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Seedings\\RestraurantSeeder.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T06:49:52.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IRestraurantSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Seedings\\IRestraurantSeeder.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Seedings\\IRestraurantSeeder.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Seedings\\IRestraurantSeeder.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Seedings\\IRestraurantSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBQwAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T06:49:39.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Constants.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Authorisation\\Constants.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Infrastructure\\Authorisation\\Constants.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Authorisation\\Constants.cs",
+              "RelativeToolTip": "..\\Restraurants.Infrastructure\\Authorisation\\Constants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:37:15.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CreatedMultipleRestaurantsRequirementHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Requirements\\CreatedMultipleRestaurantsRequirementHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Infrastructure\\Requirements\\CreatedMultipleRestaurantsRequirementHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Requirements\\CreatedMultipleRestaurantsRequirementHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Infrastructure\\Requirements\\CreatedMultipleRestaurantsRequirementHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:57:03.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CreatedMultipleRestaurantsRequirement.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Requirements\\CreatedMultipleRestaurantsRequirement.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Infrastructure\\Requirements\\CreatedMultipleRestaurantsRequirement.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Requirements\\CreatedMultipleRestaurantsRequirement.cs",
+              "RelativeToolTip": "..\\Restraurants.Infrastructure\\Requirements\\CreatedMultipleRestaurantsRequirement.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:56:43.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MinimumAgeRequirement.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Requirements\\MinimumAgeRequirement.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Infrastructure\\Requirements\\MinimumAgeRequirement.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Requirements\\MinimumAgeRequirement.cs",
+              "RelativeToolTip": "..\\Restraurants.Infrastructure\\Requirements\\MinimumAgeRequirement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:55:21.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DishesController.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Controllers\\DishesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DishesController.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Controllers\\DishesController.cs",
+              "RelativeToolTip": "Controllers\\DishesController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T16:49:11.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "GetDishesForRestaurantQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishesForRestaurant\\GetDishesForRestaurantQueryHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishesForRestaurant\\GetDishesForRestaurantQueryHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishesForRestaurant\\GetDishesForRestaurantQueryHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishesForRestaurant\\GetDishesForRestaurantQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:22:08.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Restraurant.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Entities\\Restraurant.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Domain\\Entities\\Restraurant.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Entities\\Restraurant.cs",
+              "RelativeToolTip": "..\\Restraurants.Domain\\Entities\\Restraurant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T10:45:37.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CreateDishCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Handlers\\CreateDishCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Dishes\\Handlers\\CreateDishCommandHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Handlers\\CreateDishCommandHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Dishes\\Handlers\\CreateDishCommandHandler.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAArwBQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:10:46.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "GetRestraurantByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Handlers\\GetRestraurantByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\Handlers\\GetRestraurantByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Handlers\\GetRestraurantByIdQueryHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\Handlers\\GetRestraurantByIdQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:14:09.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RestraurantsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Repositories\\RestraurantsRepository.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Repositories\\RestraurantsRepository.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Repositories\\RestraurantsRepository.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Repositories\\RestraurantsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:01:26.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "RestraurantDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\RestraurantDBContext.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\RestraurantDBContext.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\RestraurantDBContext.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\RestraurantDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:13:56.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "GetDishesForRestaurantQuery.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishesForRestaurant\\GetDishesForRestaurantQuery.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishesForRestaurant\\GetDishesForRestaurantQuery.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishesForRestaurant\\GetDishesForRestaurantQuery.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishesForRestaurant\\GetDishesForRestaurantQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:21:52.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Restraurants.API.csproj",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Restraurants.API.csproj",
+              "RelativeDocumentMoniker": "Restraurants.API.csproj",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Restraurants.API.csproj",
+              "RelativeToolTip": "Restraurants.API.csproj",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBQAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-09T09:25:33.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IDishesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Interfaces\\Repositories\\IDishesRepository.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Interfaces\\Repositories\\IDishesRepository.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Interfaces\\Repositories\\IDishesRepository.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Interfaces\\Repositories\\IDishesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:12:03.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "DishesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Repositories\\DishesRepository.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Repositories\\DishesRepository.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Repositories\\DishesRepository.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Repositories\\DishesRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:12:27.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CreateDishCommand.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Commands\\CreateDish\\CreateDishCommand.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Dishes\\Commands\\CreateDish\\CreateDishCommand.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Commands\\CreateDish\\CreateDishCommand.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Dishes\\Commands\\CreateDish\\CreateDishCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:09:15.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CreateRestraurantCommand.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Command\\CreateRestraurantCommand.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\Command\\CreateRestraurantCommand.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Command\\CreateRestraurantCommand.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\Command\\CreateRestraurantCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:16:11.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IRestraurantRepository.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Interfaces\\Repositories\\IRestraurantRepository.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Interfaces\\Repositories\\IRestraurantRepository.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Interfaces\\Repositories\\IRestraurantRepository.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Interfaces\\Repositories\\IRestraurantRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:54:31.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "RemoveUserRoleCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\Handlers\\RemoveUserRoleCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Users\\Handlers\\RemoveUserRoleCommandHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\Handlers\\RemoveUserRoleCommandHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Users\\Handlers\\RemoveUserRoleCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:33:07.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABBwBAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T09:27:57.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "UpdateUserDetailsCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\Handlers\\UpdateUserDetailsCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Users\\Handlers\\UpdateUserDetailsCommandHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\Handlers\\UpdateUserDetailsCommandHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Users\\Handlers\\UpdateUserDetailsCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T20:34:58.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "AssignUserRoleCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\Handlers\\AssignUserRoleCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Users\\Handlers\\AssignUserRoleCommandHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\Handlers\\AssignUserRoleCommandHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Users\\Handlers\\AssignUserRoleCommandHandler.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAIwB8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:59:11.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IdentityController.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Controllers\\IdentityController.cs",
+              "RelativeDocumentMoniker": "Controllers\\IdentityController.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Controllers\\IdentityController.cs",
+              "RelativeToolTip": "Controllers\\IdentityController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwBoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T20:27:04.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Dish.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Entities\\Dish.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Domain\\Entities\\Dish.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Entities\\Dish.cs",
+              "RelativeToolTip": "..\\Restraurants.Domain\\Entities\\Dish.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T10:57:26.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "..\\Restraurants.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T20:18:03.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "RestraurantUserClaimsPrincipalFactory.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Authorisation\\RestraurantUserClaimsPrincipalFactory.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Infrastructure\\Authorisation\\RestraurantUserClaimsPrincipalFactory.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Authorisation\\RestraurantUserClaimsPrincipalFactory.cs",
+              "RelativeToolTip": "..\\Restraurants.Infrastructure\\Authorisation\\RestraurantUserClaimsPrincipalFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:39:09.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ServiceClassExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Extensions\\ServiceClassExtensions.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Infrastructure\\Extensions\\ServiceClassExtensions.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Extensions\\ServiceClassExtensions.cs",
+              "RelativeToolTip": "..\\Restraurants.Infrastructure\\Extensions\\ServiceClassExtensions.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:51:44.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "UpdateUserDetailsCommand.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\Commands\\UpdateUserDetails\\UpdateUserDetailsCommand.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Users\\Commands\\UpdateUserDetails\\UpdateUserDetailsCommand.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\Commands\\UpdateUserDetails\\UpdateUserDetailsCommand.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Users\\Commands\\UpdateUserDetails\\UpdateUserDetailsCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T20:31:39.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "RemoveUserRoleCommand.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\Commands\\UpdateUserDetails\\RemoveUserRoleCommand.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Users\\Commands\\UpdateUserDetails\\RemoveUserRoleCommand.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\Commands\\UpdateUserDetails\\RemoveUserRoleCommand.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Users\\Commands\\UpdateUserDetails\\RemoveUserRoleCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:31:25.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AssignUserRoleCommand.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\Commands\\UpdateUserDetails\\AssignUserRoleCommand.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Users\\Commands\\UpdateUserDetails\\AssignUserRoleCommand.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Users\\Commands\\UpdateUserDetails\\AssignUserRoleCommand.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Users\\Commands\\UpdateUserDetails\\AssignUserRoleCommand.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAnwAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T07:58:31.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Constants\\UserRole.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Domain\\Constants\\UserRole.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Domain\\Constants\\UserRole.cs",
+              "RelativeToolTip": "..\\Restraurants.Domain\\Constants\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T06:00:08.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ServiceCollectionExtension.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Extensions\\ServiceCollectionExtension.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Extensions\\ServiceCollectionExtension.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Extensions\\ServiceCollectionExtension.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Extensions\\ServiceCollectionExtension.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:44:27.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "CreateDishCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Validators\\CreateDishCommandValidator.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Validators\\CreateDishCommandValidator.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Validators\\CreateDishCommandValidator.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Validators\\CreateDishCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:10:12.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-13T05:31:23.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "IUserContext.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Interfaces\\IUserContext.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Interfaces\\IUserContext.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Interfaces\\IUserContext.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Interfaces\\IUserContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T20:12:08.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "20251118204934_added-additional-user-details.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251118204934_added-additional-user-details.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Migrations\\20251118204934_added-additional-user-details.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251118204934_added-additional-user-details.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Migrations\\20251118204934_added-additional-user-details.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T20:49:34.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "WebApplicationBuilderExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Extensions\\WebApplicationBuilderExtensions.cs",
+              "RelativeDocumentMoniker": "Extensions\\WebApplicationBuilderExtensions.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Extensions\\WebApplicationBuilderExtensions.cs",
+              "RelativeToolTip": "Extensions\\WebApplicationBuilderExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T06:09:37.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "20251118045702_Identity-added.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251118045702_Identity-added.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Migrations\\20251118045702_Identity-added.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251118045702_Identity-added.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Migrations\\20251118045702_Identity-added.cs",
+              "ViewState": "AgIAANUAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T04:57:02.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "GetDishByIdForRestaurantQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishByIdForRestaurant\\GetDishByIdForRestaurantQueryHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishByIdForRestaurant\\GetDishByIdForRestaurantQueryHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishByIdForRestaurant\\GetDishByIdForRestaurantQueryHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishByIdForRestaurant\\GetDishByIdForRestaurantQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAACBjwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:20:31.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "GetDishByIdForRestaurantQuery.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishByIdForRestaurant\\GetDishByIdForRestaurantQuery.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishByIdForRestaurant\\GetDishByIdForRestaurantQuery.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishByIdForRestaurant\\GetDishByIdForRestaurantQuery.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Dishes\\Queries\\GetDishByIdForRestaurant\\GetDishByIdForRestaurantQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:20:06.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "DeleteAllDishesForRestaurantCommand.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Commands\\DeleteDish\\DeleteAllDishesForRestaurantCommand.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Dishes\\Commands\\DeleteDish\\DeleteAllDishesForRestaurantCommand.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\Commands\\DeleteDish\\DeleteAllDishesForRestaurantCommand.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Dishes\\Commands\\DeleteDish\\DeleteAllDishesForRestaurantCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T18:08:19.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "DishProfile.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\DishProfile.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Dishes\\DishProfile.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\DishProfile.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Dishes\\DishProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:39:38.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "DishDTO.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\DishDTO.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Dishes\\DishDTO.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Dishes\\DishDTO.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Dishes\\DishDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T10:39:36.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "GetAllRestraurantQuery.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Query\\GetAllRestraurantQuery.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\Query\\GetAllRestraurantQuery.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Query\\GetAllRestraurantQuery.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\Query\\GetAllRestraurantQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:12:48.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "UpdateRestraurantCommand.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Command\\UpdateRestraurantCommand.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\Command\\UpdateRestraurantCommand.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Command\\UpdateRestraurantCommand.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\Command\\UpdateRestraurantCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:16:28.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-09T09:26:39.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "DeleteRestraurantCommand.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Command\\DeleteRestraurantCommand.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\Command\\DeleteRestraurantCommand.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Command\\DeleteRestraurantCommand.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\Command\\DeleteRestraurantCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:16:20.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "RestraurantService.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\RestraurantService.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\RestraurantService.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\RestraurantService.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\RestraurantService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAwwCcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:15:43.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "IRestraurantService.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\IRestraurantService.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\IRestraurantService.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\IRestraurantService.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\IRestraurantService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:14:16.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "GetRestraurantByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Query\\GetRestraurantByIdQuery.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\Query\\GetRestraurantByIdQuery.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Query\\GetRestraurantByIdQuery.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\Query\\GetRestraurantByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:14:05.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "CreateRestraurantDTO.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\DTOs\\CreateRestraurantDTO.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\DTOs\\CreateRestraurantDTO.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\DTOs\\CreateRestraurantDTO.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\DTOs\\CreateRestraurantDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:13:52.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "CreateRestraurantDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Validators\\CreateRestraurantDtoValidator.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Validators\\CreateRestraurantDtoValidator.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Validators\\CreateRestraurantDtoValidator.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Validators\\CreateRestraurantDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T05:20:26.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Restraurants.Persistence.csproj",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Restraurants.Persistence.csproj",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Restraurants.Persistence.csproj",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Restraurants.Persistence.csproj",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Restraurants.Persistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-12T10:16:17.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Restraurants.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Restraurants.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "..\\Restraurants.Infrastructure\\Restraurants.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Infrastructure\\Restraurants.Infrastructure.csproj",
+              "RelativeToolTip": "..\\Restraurants.Infrastructure\\Restraurants.Infrastructure.csproj",
+              "ViewState": "AgIAAAEAAAAAAAAAAIBpwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-09T10:47:52.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Restraurants.API.http",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Restraurants.API.http",
+              "RelativeDocumentMoniker": "Restraurants.API.http",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\Restraurants.API.http",
+              "RelativeToolTip": "Restraurants.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-13T10:27:53.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.API\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAEUAAAAAAAAAAOBvwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-13T08:56:15.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "20251113071417_tables-addition.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251113071417_tables-addition.Designer.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Migrations\\20251113071417_tables-addition.Designer.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251113071417_tables-addition.Designer.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Migrations\\20251113071417_tables-addition.Designer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:21:05.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "CreateRestraurantCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Command\\CreateRestraurantCommandHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\Command\\CreateRestraurantCommandHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Command\\CreateRestraurantCommandHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\Command\\CreateRestraurantCommandHandler.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:16:15.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "GetAllRestraurantQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Query\\GetAllRestraurantQueryHandler.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Features\\Restraurant\\Query\\GetAllRestraurantQueryHandler.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Features\\Restraurant\\Query\\GetAllRestraurantQueryHandler.cs",
+              "RelativeToolTip": "..\\Restraurants.Application\\Features\\Restraurant\\Query\\GetAllRestraurantQueryHandler.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:14:01.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "20251113071417_tables-addition.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251113071417_tables-addition.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Migrations\\20251113071417_tables-addition.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251113071417_tables-addition.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Migrations\\20251113071417_tables-addition.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAwwEEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:14:17.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "20251113055429_initial-schema-for-restraurantDB.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251113055429_initial-schema-for-restraurantDB.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Migrations\\20251113055429_initial-schema-for-restraurantDB.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251113055429_initial-schema-for-restraurantDB.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Migrations\\20251113055429_initial-schema-for-restraurantDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:54:29.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "RestraurantDBContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\RestraurantDBContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Migrations\\RestraurantDBContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\RestraurantDBContextModelSnapshot.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Migrations\\RestraurantDBContextModelSnapshot.cs",
+              "ViewState": "AgIAAF0BAAAAAAAAAAAiwHEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:57:44.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "20251113054432_initial-schema-for-restraurantDB.cs",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251113054432_initial-schema-for-restraurantDB.cs",
+              "RelativeDocumentMoniker": "..\\Restraurants.Persistence\\Migrations\\20251113054432_initial-schema-for-restraurantDB.cs",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Persistence\\Migrations\\20251113054432_initial-schema-for-restraurantDB.cs",
+              "RelativeToolTip": "..\\Restraurants.Persistence\\Migrations\\20251113054432_initial-schema-for-restraurantDB.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T05:44:32.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "Restraurants.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Restraurants.Application.csproj",
+              "RelativeDocumentMoniker": "..\\Restraurants.Application\\Restraurants.Application.csproj",
+              "ToolTip": "C:\\Users\\divesh.mittal\\Desktop\\Restraurants\\Restraurants.Application\\Restraurants.Application.csproj",
+              "RelativeToolTip": "..\\Restraurants.Application\\Restraurants.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAGBnwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-09T10:47:50.545Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

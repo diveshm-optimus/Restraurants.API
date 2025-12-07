@@ -1,0 +1,29 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Restraurants.Domain.Entities;
+using Restraurants.Application.Interfaces.Repositories;
+
+namespace Restraurants.Persistence.Repositories
+{
+    internal class RestraurantsRepository : GenericRepository<Restraurant>, IRestraurantRepository
+    {
+        private readonly RestraurantDBContext _context;
+        public RestraurantsRepository(RestraurantDBContext context) : base(context)
+        {
+            _context = context;
+        }
+
+        public new async Task<IEnumerable<Restraurant>> GetAllAsync()
+        {
+            return await _context.Restraurants
+                .Include(r => r.Dishes)
+                .ToListAsync();
+        }
+
+        public new async Task<Restraurant?> GetByIdAsync(int id)
+        {
+            return await _context.Restraurants
+                .Include(r => r.Dishes)
+                .FirstOrDefaultAsync(x => x.Id == id);
+        }
+    }
+}

@@ -1,0 +1,55 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Restraurants.Application.Interfaces.Repositories;
+
+namespace Restraurants.Persistence.Repositories
+{
+    internal class GenericRepository<T> : IGenericRepository<T> where T : class
+    {
+        protected readonly RestraurantDBContext dbContext;
+        protected readonly DbSet<T> dbSet;
+
+        public GenericRepository(RestraurantDBContext context)
+        {
+            dbContext = context;
+            dbSet = dbContext.Set<T>();
+        }
+
+        public async Task<int> CreateAsync(T entity)
+        {
+            await dbSet.AddAsync(entity);
+            await dbContext.SaveChangesAsync();
+            // Try to read Id if present, else return 0
+            var idProp = typeof(T).GetProperty("Id");
+            if (idProp != null && idProp.PropertyType == typeof(int))
+            {
+                var value = idProp.GetValue(entity);
+                return value is int id ? id : 0;
+            }
+            return 0;
+        }
+
+        public async Task<IEnumerable<T>> GetAllAsync()
+        {
+            return await dbSet.ToListAsync();
+        }
+
+        public async Task<T?> GetByIdAsync(int id)
+        {
+            // Use EF.Property to avoid constraints on T
+            return await dbSet.FirstOrDefaultAsync(x => EF.Property<int>(x, "Id") == id);
+        }
+
+        public async Task<bool> UpdateAsync(T entity)
+        {
+            dbSet.Update(entity);
+            await dbContext.SaveChangesAsync();
+            return true;
+        }
+        public async Task<bool> DeleteAsync(T entity)
+        {
+            dbSet.Remove(entity);
+            await dbContext.SaveChangesAsync();
+            return true;
+        }
+    }
+}

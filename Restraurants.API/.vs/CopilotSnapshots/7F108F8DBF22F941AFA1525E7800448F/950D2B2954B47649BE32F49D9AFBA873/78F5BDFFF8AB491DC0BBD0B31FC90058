@@ -1,0 +1,15 @@
+﻿namespace Restraurants.Application.Interfaces.Repositories
+{
+    using System.Linq.Expressions;
+
+    public interface IGenericRepository<T> where T : class
+    {
+        public Task<IEnumerable<T>> GetAllAsync();
+        public Task<bool> CreateAsync(T Entity);
+        public Task<bool> UpdateAsync(T Entity);
+        public Task<T> GetByIdAsync(int id);
+        public Task<bool> DeleteAsync(T entity);
+        public Task<IEnumerable<T>> GetAllAsync(params Expression<System.Func<T, object>>[] includes);
+        public Task<T> GetByIdAsync(int id, params Expression<System.Func<T, object>>[] includes);
+    }
+}

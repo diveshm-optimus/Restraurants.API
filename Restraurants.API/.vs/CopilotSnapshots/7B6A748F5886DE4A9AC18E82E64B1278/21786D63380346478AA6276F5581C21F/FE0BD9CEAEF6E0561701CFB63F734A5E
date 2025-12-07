@@ -1,0 +1,9 @@
+﻿using Restraurants.Domain.Entities;
+
+namespace Restraurants.Application.Interfaces.Repositories
+{
+    public interface IRestraurantRepository : IGenericRepository<Restraurant>
+    {
+        // Additional restaurant-specific methods can be added here later.
+    }
+}

@@ -1,0 +1,16 @@
+﻿namespace Restraurants.Application.Interfaces.Repositories
+{
+    public interface IGenericRepository<T> where T : class
+    {
+        // Returns all entities
+        Task<IEnumerable<T>> GetAllAsync();
+        // Creates entity and returns its generated Id
+        Task<int> CreateAsync(T entity);
+        // Updates entity and returns success flag
+        Task<bool> UpdateAsync(T entity);
+        // Gets entity by Id (nullable if not found)
+        Task<T?> GetByIdAsync(int id);
+        // Deletes entity and returns success flag
+        Task<bool> DeleteAsync(T entity);
+    }
+}

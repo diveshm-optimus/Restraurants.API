@@ -1,0 +1,6 @@
+﻿@Restraurants.API_HostAddress = https://localhost:44364
+
+@id=0
+GET {{Restraurants.API_HostAddress}}/api/restraurants/{{id}}
+
+###

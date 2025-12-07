@@ -1,0 +1,12 @@
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Domain\bin\Debug\net8.0\Restraurants.Domain.deps.json
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Domain\bin\Debug\net8.0\Restraurants.Domain.dll
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Domain\bin\Debug\net8.0\Restraurants.Domain.pdb
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Domain\obj\Debug\net8.0\Restraurants.Domain.csproj.AssemblyReference.cache
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Domain\obj\Debug\net8.0\Restraurants.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Domain\obj\Debug\net8.0\Restraurants.Domain.AssemblyInfoInputs.cache
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Domain\obj\Debug\net8.0\Restraurants.Domain.AssemblyInfo.cs
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Domain\obj\Debug\net8.0\Restraurants.Domain.csproj.CoreCompileInputs.cache
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Domain\obj\Debug\net8.0\Restraurants.Domain.dll
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Domain\obj\Debug\net8.0\refint\Restraurants.Domain.dll
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Domain\obj\Debug\net8.0\Restraurants.Domain.pdb
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Domain\obj\Debug\net8.0\ref\Restraurants.Domain.dll

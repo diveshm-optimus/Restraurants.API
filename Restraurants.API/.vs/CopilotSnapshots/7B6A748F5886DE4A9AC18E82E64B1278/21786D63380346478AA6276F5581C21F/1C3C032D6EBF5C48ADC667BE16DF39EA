@@ -1,0 +1,9 @@
+﻿using Restraurants.Application.Interfaces.Repositories;
+using Restraurants.Domain.Entities;
+
+namespace Restaurants.Domain.Repositories;
+
+public interface IDishesRepository : IGenericRepository<Dish>
+{
+    Task<bool> DeleteRangeAsync(IEnumerable<Dish> dishes);
+}

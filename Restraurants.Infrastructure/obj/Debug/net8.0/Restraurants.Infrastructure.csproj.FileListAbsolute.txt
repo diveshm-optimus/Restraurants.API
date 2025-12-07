@@ -1,0 +1,17 @@
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\bin\Debug\net8.0\Restraurants.Infrastructure.deps.json
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\bin\Debug\net8.0\Restraurants.Infrastructure.dll
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\bin\Debug\net8.0\Restraurants.Infrastructure.pdb
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\bin\Debug\net8.0\Restraurants.Application.dll
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\bin\Debug\net8.0\Restraurants.Domain.dll
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\bin\Debug\net8.0\Restraurants.Application.pdb
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\bin\Debug\net8.0\Restraurants.Domain.pdb
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\obj\Debug\net8.0\Restraurants.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\obj\Debug\net8.0\Restraurants.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\obj\Debug\net8.0\Restraurants.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\obj\Debug\net8.0\Restraurants.Infrastructure.AssemblyInfo.cs
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\obj\Debug\net8.0\Restraurants.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\obj\Debug\net8.0\Restraur.B0C7C5AF.Up2Date
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\obj\Debug\net8.0\Restraurants.Infrastructure.dll
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\obj\Debug\net8.0\refint\Restraurants.Infrastructure.dll
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\obj\Debug\net8.0\Restraurants.Infrastructure.pdb
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Infrastructure\obj\Debug\net8.0\ref\Restraurants.Infrastructure.dll

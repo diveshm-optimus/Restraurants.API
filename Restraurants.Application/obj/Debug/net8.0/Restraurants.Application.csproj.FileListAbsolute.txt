@@ -1,0 +1,15 @@
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\bin\Debug\net8.0\Restraurants.Application.deps.json
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\bin\Debug\net8.0\Restraurants.Application.dll
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\bin\Debug\net8.0\Restraurants.Application.pdb
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\bin\Debug\net8.0\Restraurants.Domain.dll
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\bin\Debug\net8.0\Restraurants.Domain.pdb
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\obj\Debug\net8.0\Restraurants.Application.csproj.AssemblyReference.cache
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\obj\Debug\net8.0\Restraurants.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\obj\Debug\net8.0\Restraurants.Application.AssemblyInfoInputs.cache
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\obj\Debug\net8.0\Restraurants.Application.AssemblyInfo.cs
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\obj\Debug\net8.0\Restraurants.Application.csproj.CoreCompileInputs.cache
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\obj\Debug\net8.0\Restraur.9175D37D.Up2Date
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\obj\Debug\net8.0\Restraurants.Application.dll
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\obj\Debug\net8.0\refint\Restraurants.Application.dll
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\obj\Debug\net8.0\Restraurants.Application.pdb
+C:\Users\divesh.mittal\Desktop\Restraurants\Restraurants.Application\obj\Debug\net8.0\ref\Restraurants.Application.dll
